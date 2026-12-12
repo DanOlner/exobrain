@@ -19,7 +19,7 @@ A few things flow from that:
 - I am mulling picking on scenes from the book and working through them openly to piece the whole together. That way I can partly tell the story as it goes, though not necessarily linearly, and in ways that may alter as we go.
 	- Doing this, I'm mulling how to connect to people who might be interested in this fairly odd way of doing things.
 
-So, picking a single scene - [[oldscript/oldscript_scenes/Hill -- Outside line\|Hill/Rem first]]...
+So, picking a single scene - [[Oldscript/oldscript_scenes/Hill -- Outside line\|Hill/Rem first]]...
 
 ## Regional econs writing - why / what / maybe not? [[3rd-Feb-2026\|3rd-Feb-2026]]
 { #4779eb}
