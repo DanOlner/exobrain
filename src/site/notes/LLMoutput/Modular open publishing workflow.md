@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/ll-moutput/modular-open-publishing-workflow/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/ll-moutput/modular-open-publishing-workflow/","created":"2026-02-10T13:43:33.568+00:00","updated":"2026-02-24T11:01:49.986+00:00","dg-note-properties":{}}
 ---
 
 ## Maximising Openness & Contribution Acknowledgement

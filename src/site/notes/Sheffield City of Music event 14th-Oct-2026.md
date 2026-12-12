@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/sheffield-city-of-music-event-14th-oct-2026/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/sheffield-city-of-music-event-14th-oct-2026/","created":"2026-10-16T11:41:17.881+01:00","updated":"2026-10-16T18:03:45.764+01:00","dg-note-properties":{}}
 ---
 
 ## On a proposed Sheffield Office for Music

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/exobrain-diary/","tags":["brainsystems"],"dg-note-properties":{"tags":"brainsystems"}}
+{"dg-publish":true,"permalink":"/exobrain-diary/","tags":["brainsystems"],"created":"2025-12-13T19:27:16.439+00:00","updated":"2026-02-04T12:01:18.291+00:00","dg-note-properties":{"tags":"brainsystems"}}
 ---
 
 

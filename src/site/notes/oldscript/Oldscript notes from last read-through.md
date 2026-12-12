@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/oldscript/oldscript-notes-from-last-read-through/","tags":["oldscript"],"dg-note-properties":{"tags":["oldscript"]}}
+{"dg-publish":true,"permalink":"/oldscript/oldscript-notes-from-last-read-through/","tags":["oldscript"],"created":"2025-12-11T13:25:33.966+00:00","updated":"2026-08-20T14:49:31.118+01:00","dg-note-properties":{"tags":["oldscript"]}}
 ---
 
 

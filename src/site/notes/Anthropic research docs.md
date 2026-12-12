@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/anthropic-research-docs/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/anthropic-research-docs/","created":"2026-10-13T16:15:19.715+01:00","updated":"2026-10-13T16:24:15.817+01:00","dg-note-properties":{}}
 ---
 
 See (vault internal not on exobrain) [[Jobs/Anthropic AI impact job\|Anthropic AI impact job]]. Sticking on here so linux-Claude can see it.

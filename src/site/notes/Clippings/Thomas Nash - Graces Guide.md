@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/clippings/thomas-nash-graces-guide/","title":"Thomas Nash - Graces Guide","tags":["clippings","stworks","industrial"],"dg-note-properties":{"title":"Thomas Nash - Graces Guide","source":"https://www.gracesguide.co.uk/Thomas_Nash","author":null,"published":null,"created":"2025-12-02","description":null,"tags":["clippings","stworks","industrial"]}}
+{"dg-publish":true,"permalink":"/clippings/thomas-nash-graces-guide/","title":"Thomas Nash - Graces Guide","tags":["clippings","stworks","industrial"],"created":"2025-12-02T19:07:46.650+00:00","updated":"2025-12-02T19:11:58.870+00:00","dg-note-properties":{"title":"Thomas Nash - Graces Guide","source":"https://www.gracesguide.co.uk/Thomas_Nash","author":null,"published":null,"created":"2025-12-02","description":null,"tags":["clippings","stworks","industrial"]}}
 ---
 
 Key quote [[Clippings/Thomas Nash - Graces Guide#^66daa1\|here]].

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/game-money-magic/","tags":["socialoperatingsystems"],"dg-note-properties":{"tags":["socialoperatingsystems"]}}
+{"dg-publish":true,"permalink":"/game-money-magic/","tags":["socialoperatingsystems"],"created":"2025-12-04T22:21:26.596+00:00","updated":"2025-12-18T15:27:27.034+00:00","dg-note-properties":{"tags":["socialoperatingsystems"]}}
 ---
 
 # Links:

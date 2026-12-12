@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/ai-skills-hub-1st-encounter/","tags":["AI"],"dg-note-properties":{"tags":["AI"]}}
+{"dg-publish":true,"permalink":"/ai-skills-hub-1st-encounter/","tags":["AI"],"created":"2026-01-31T02:49:22.652+00:00","updated":"2026-07-14T17:42:09.597+01:00","dg-note-properties":{"tags":["AI"]}}
 ---
 
 # Now I've looked... 

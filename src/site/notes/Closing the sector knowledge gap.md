@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/closing-the-sector-knowledge-gap/","tags":["regecon"],"dg-note-properties":{"tags":["regecon"]}}
+{"dg-publish":true,"permalink":"/closing-the-sector-knowledge-gap/","tags":["regecon"],"created":"2025-12-12T13:49:40.739+00:00","updated":"2025-12-12T14:19:03.766+00:00","dg-note-properties":{"tags":["regecon"]}}
 ---
 
 # What?

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/oldscript/oldscript-scenes/john-predator-prey/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/oldscript/oldscript-scenes/john-predator-prey/","created":"2026-02-27T10:08:40.979+00:00","updated":"2026-06-02T16:02:44.207+01:00","dg-note-properties":{}}
 ---
 
 He opened his eyes. Remembered. Closed them again, lay still on the bed.

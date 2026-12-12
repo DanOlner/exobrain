@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/ll-moutput/fridman-irving-finkel-transcript-summary-by-chat-gpt/","tags":["language","socialoperatingsystems"],"dg-note-properties":{"tags":["language","socialoperatingsystems"]}}
+{"dg-publish":true,"permalink":"/ll-moutput/fridman-irving-finkel-transcript-summary-by-chat-gpt/","tags":["language","socialoperatingsystems"],"created":"2025-12-15T15:19:03.368+00:00","updated":"2026-01-06T11:05:22.441+00:00","dg-note-properties":{"tags":["language","socialoperatingsystems"]}}
 ---
 
 

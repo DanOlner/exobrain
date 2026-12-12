@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/the-game/","tags":["socialoperatingsystems"],"dg-note-properties":{"tags":["socialoperatingsystems"]}}
+{"dg-publish":true,"permalink":"/the-game/","tags":["socialoperatingsystems"],"created":"2025-12-05T16:31:11.676+00:00","updated":"2025-12-05T16:37:57.594+00:00","dg-note-properties":{"tags":["socialoperatingsystems"]}}
 ---
 
 # Me on signal (2025): 

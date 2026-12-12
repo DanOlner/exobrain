@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/list-of-projects-built-with-claude-code-summer-autumn-2026/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/list-of-projects-built-with-claude-code-summer-autumn-2026/","created":"2026-11-05T12:10:40.739+00:00","updated":"2026-11-05T13:21:35.441+00:00","dg-note-properties":{}}
 ---
 
 # What's this?

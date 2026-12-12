@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/andy-matuschak-on-notes/","tags":["brainsystems"],"dg-note-properties":{"tags":["brainsystems"]}}
+{"dg-publish":true,"permalink":"/andy-matuschak-on-notes/","tags":["brainsystems"],"created":"2025-12-13T14:55:27.640+00:00","updated":"2025-12-13T16:24:50.412+00:00","dg-note-properties":{"tags":["brainsystems"]}}
 ---
 
 - [Main website](https://andymatuschak.org)

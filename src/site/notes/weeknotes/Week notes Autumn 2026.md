@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/weeknotes/week-notes-autumn-2026/","dg-note-properties":{"tags":null}}
+{"dg-publish":true,"permalink":"/weeknotes/week-notes-autumn-2026/","created":"2026-09-30T12:59:23.882+01:00","updated":"2026-10-03T14:52:46.013+01:00","dg-note-properties":{"tags":null}}
 ---
 
 Newest at the top.

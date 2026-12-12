@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/llm-use-in-work-experimenting-with-short-guidelines/","tags":["AI","brainsystems"],"dg-note-properties":{"tags":["AI","brainsystems"]}}
+{"dg-publish":true,"permalink":"/llm-use-in-work-experimenting-with-short-guidelines/","tags":["AI","brainsystems"],"created":"2026-02-12T12:34:34.880+00:00","updated":"2026-03-05T10:56:38.991+00:00","dg-note-properties":{"tags":["AI","brainsystems"]}}
 ---
 
 ## What's this doc?

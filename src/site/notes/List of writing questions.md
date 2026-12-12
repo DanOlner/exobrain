@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/list-of-writing-questions/","tags":["brainsystems"],"dg-note-properties":{"tags":["brainsystems"]}}
+{"dg-publish":true,"permalink":"/list-of-writing-questions/","tags":["brainsystems"],"created":"2025-12-09T14:34:42.640+00:00","updated":"2026-10-29T10:20:41.114+00:00","dg-note-properties":{"tags":["brainsystems"]}}
 ---
 
 ## See also

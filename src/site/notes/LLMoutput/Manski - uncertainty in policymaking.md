@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/ll-moutput/manski-uncertainty-in-policymaking/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/ll-moutput/manski-uncertainty-in-policymaking/","created":"2026-02-10T12:06:26.305+00:00","updated":"2026-02-10T12:07:26.634+00:00","dg-note-properties":{}}
 ---
 
 # Uncertainty in Policymaking

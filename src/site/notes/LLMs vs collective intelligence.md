@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/ll-ms-vs-collective-intelligence/","tags":["AI","socialoperatingsystems","llm"],"dg-note-properties":{"tags":["AI","socialoperatingsystems","llm"]}}
+{"dg-publish":true,"permalink":"/ll-ms-vs-collective-intelligence/","tags":["AI","socialoperatingsystems","llm"],"created":"2025-12-03T17:25:32.442+00:00","updated":"2026-10-17T14:54:14.184+01:00","dg-note-properties":{"tags":["AI","socialoperatingsystems","llm"]}}
 ---
 
 Need to understand firm collective intelligence before any idea about LLM impact.

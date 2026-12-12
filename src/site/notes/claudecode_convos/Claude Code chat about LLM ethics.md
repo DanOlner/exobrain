@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/claudecode-convos/claude-code-chat-about-llm-ethics/","tags":["AI"],"dg-note-properties":{"tags":["AI"]}}
+{"dg-publish":true,"permalink":"/claudecode-convos/claude-code-chat-about-llm-ethics/","tags":["AI"],"created":"2026-02-12T14:39:50.156+00:00","updated":"2026-02-12T14:44:38.863+00:00","dg-note-properties":{"tags":["AI"]}}
 ---
 
 # Claude Code Conversation

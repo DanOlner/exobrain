@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/oldscript/oldscript-scenes/hill-outside-line/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/oldscript/oldscript-scenes/hill-outside-line/","created":"2025-12-13T13:54:24.142+00:00","updated":"2025-12-13T13:54:46.313+00:00","dg-note-properties":{}}
 ---
 
 "The Wondrous Torsos. Diffraction Orifice. The Untidy Igloos."

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/sheffield-testing-works/","tags":["stworks"],"dg-note-properties":{"tags":["stworks"]}}
+{"dg-publish":true,"permalink":"/sheffield-testing-works/","tags":["stworks"],"created":"2025-12-01T16:40:54.203+00:00","updated":"2025-12-02T19:45:45.025+00:00","dg-note-properties":{"tags":["stworks"]}}
 ---
 
 ## Mentioned in [[Clippings/Accident at Levant Tin Mine 1919\|this article on the 1919 Levant Mining Accident]]: 

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/holiday-phrenology-regional-quant/","tags":["regecon"],"dg-note-properties":{"tags":["regecon"]}}
+{"dg-publish":true,"permalink":"/holiday-phrenology-regional-quant/","tags":["regecon"],"created":"2026-09-17T12:46:23.418+01:00","updated":"2026-09-17T12:48:00.886+01:00","dg-note-properties":{"tags":["regecon"]}}
 ---
 
 [Posted](https://lnkd.in/p/eU2YcYDQ) on LinkedIn [[17th-Sep-2026\|17th-Sep-2026]].

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/oldscript/old-script-journal/","tags":["oldscript","scifi","AI","planner"],"dg-note-properties":{"tags":["oldscript","scifi","AI","planner"]}}
+{"dg-publish":true,"permalink":"/oldscript/old-script-journal/","tags":["oldscript","scifi","AI","planner"],"created":"2025-12-02T12:23:36.265+00:00","updated":"2026-11-06T09:47:05.023+00:00","dg-note-properties":{"tags":["oldscript","scifi","AI","planner"]}}
 ---
 
 # Random thoughts
@@ -8,6 +8,7 @@
 - Tru and outside line: outside becomes much more a refuge for refuseniks, but Tru is like "fucking hell you think I like it out here? Fucking self-righteous pricks weaving baskets and living off lentils and telling themselves they're pure and happy. I want to get back in, please God!"
 - Meat proxy! https://www.reddit.com/r/ENGLISH/comments/1w5ft7u/i_am_curious_what_the_phrase_meat_proxy_conjures/ Via [Tom Watson on LinkedIn](https://lnkd.in/p/eAwvN-Mw).
 - Bouncing off [this in nytimes](https://www.nytimes.com/2026/09/22/opinion/artificial-intelligence-ai-danger.html?searchResultPosition=1) - Tufecki on the Navier Stokes thing. AI pushing at research boundaries - what would have happened in the book? How did the uni and learning accommodate it? And then how is it that Apai is carrying out secret research on brains? That makes for a more interesting dynamic.
+- Hill/Remzi's first session - point of that is AI outside the room, demonstrate human understanding of the concepts. Doesn't mean Noah can't be taking paper notes. Can be testing DRAT too.
 
 
 # What's this?

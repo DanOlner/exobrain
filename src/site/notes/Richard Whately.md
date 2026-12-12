@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/richard-whately/","tags":["socialoperatingsystems"],"dg-note-properties":{"tags":["socialoperatingsystems"]}}
+{"dg-publish":true,"permalink":"/richard-whately/","tags":["socialoperatingsystems"],"created":"2025-12-12T15:54:26.493+00:00","updated":"2025-12-22T10:24:40.065+00:00","dg-note-properties":{"tags":["socialoperatingsystems"]}}
 ---
 
 # Why?

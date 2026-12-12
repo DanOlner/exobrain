@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/ci-b-exobrain/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/ci-b-exobrain/","tags":["gardenEntry"],"created":"2025-12-02T11:51:19.190+00:00","updated":"2026-02-03T11:34:10.314+00:00","dg-note-properties":{}}
 ---
 
 [Coveredinbees](https://coveredinbees.org) exobrain. Hi there.

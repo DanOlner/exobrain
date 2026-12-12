@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/ll-moutput/claude-code-on-the-ethics-of-llm-use/","tags":["AI"],"dg-note-properties":{"tags":["AI"]}}
+{"dg-publish":true,"permalink":"/ll-moutput/claude-code-on-the-ethics-of-llm-use/","tags":["AI"],"created":"2026-02-12T14:24:02.779+00:00","updated":"2026-02-12T14:42:21.292+00:00","dg-note-properties":{"tags":["AI"]}}
 ---
 
 *Compiled by Claude Code. Supporting doc for [[LLM use in work - experimenting with short guidelines\|LLM use in work - experimenting with short guidelines]].* Prompts / process: see [[claudecode_convos/Claude Code chat about LLM ethics\|Claude Code chat about LLM ethics]].

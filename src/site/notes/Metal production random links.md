@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/metal-production-random-links/","tags":["industrial"],"dg-note-properties":{"tags":["industrial"]}}
+{"dg-publish":true,"permalink":"/metal-production-random-links/","tags":["industrial"],"created":"2026-01-09T06:52:34.752+00:00","updated":"2026-09-24T13:54:29.019+01:00","dg-note-properties":{"tags":["industrial"]}}
 ---
 
 See also:

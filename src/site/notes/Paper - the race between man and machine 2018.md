@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/paper-the-race-between-man-and-machine-2018/","tags":["AI","productivity","technology","paper"],"dg-note-properties":{"created":"2025-12-05","source":"https://www.aeaweb.org/articles?id=10.1257%2Faer.20160696","tags":["AI","productivity","technology","paper"]}}
+{"dg-publish":true,"permalink":"/paper-the-race-between-man-and-machine-2018/","tags":["AI","productivity","technology","paper"],"created":"2025-12-03T15:10:29.805+00:00","updated":"2026-10-17T14:54:15.187+01:00","dg-note-properties":{"created":"2025-12-05","source":"https://www.aeaweb.org/articles?id=10.1257%2Faer.20160696","tags":["AI","productivity","technology","paper"]}}
 ---
 
 

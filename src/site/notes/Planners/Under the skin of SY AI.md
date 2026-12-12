@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/planners/under-the-skin-of-sy-ai/","tags":["AI"],"dg-note-properties":{"tags":["AI"]}}
+{"dg-publish":true,"permalink":"/planners/under-the-skin-of-sy-ai/","tags":["AI"],"created":"2026-10-07T15:26:28.406+01:00","updated":"2026-10-21T15:50:24.559+01:00","dg-note-properties":{"tags":["AI"]}}
 ---
 
 # Starting post

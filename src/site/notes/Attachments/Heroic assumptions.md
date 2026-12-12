@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/attachments/heroic-assumptions/","tags":["glossary"],"dg-note-properties":{"tags":["glossary"]}}
+{"dg-publish":true,"permalink":"/attachments/heroic-assumptions/","tags":["glossary"],"created":"2026-02-07T12:34:19.003+00:00","updated":"2026-02-07T12:40:28.570+00:00","dg-note-properties":{"tags":["glossary"]}}
 ---
 
 From "Model Construction and Evaluation When Theoretical Knowledge Is Scarce: Theory and Application of Partial Least Squares", Herman Wold, 1980. [PDF here](https://www.nber.org/system/files/chapters/c11693/c11693.pdf).

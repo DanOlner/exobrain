@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/oldscript/oldscript-things-from-simplenotes/","tags":["oldscript"],"dg-note-properties":{"tags":["oldscript"]}}
+{"dg-publish":true,"permalink":"/oldscript/oldscript-things-from-simplenotes/","tags":["oldscript"],"created":"2025-12-11T13:27:16.521+00:00","updated":"2026-08-20T15:01:12.407+01:00","dg-note-properties":{"tags":["oldscript"]}}
 ---
 
 
