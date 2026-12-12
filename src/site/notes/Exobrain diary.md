@@ -50,7 +50,7 @@ The plan might include:
 
 So that's all great. But what about the 'so what' and the 'really, this?' and the 'are there ways to do this differently' stuff? Tricky given headbutting through is how I've always done it. But let's have a think.
 
-I could probably start by going through the [[List of writing questions\|List of writing questions]]. Let's see what jumps out for thinking about this project.
+I could probably start by going through the [[LLMoutput/List of writing questions\|List of writing questions]]. Let's see what jumps out for thinking about this project.
 
 
 

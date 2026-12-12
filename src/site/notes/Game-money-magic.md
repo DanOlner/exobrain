@@ -9,7 +9,7 @@
 
 # Ramble
 
-Couple of starting points. Pick some bits from the [[List of writing questions\|List of writing questions]]. 
+Couple of starting points. Pick some bits from the [[LLMoutput/List of writing questions\|List of writing questions]]. 
 - What do I actually want to say about this?
 - Why? Where is it going, if anywhere? Does that matter?
 - What am I curious about even if I have no idea where it's going?
